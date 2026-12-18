@@ -4,13 +4,11 @@ This project enables you to make a influx/grafana server based on a raspberry pi
 between <> is content you will need to fill in yourself
 
 ### note!
-This project currently uses a rasp 3B+ \
-Therefore we are running influx oss 1.8, there is no further support for higher levels of influx for this version \
-An update of this project is to be expected. (rasp zero 2W is in order, it migh sound crazy but lets see if a zero can run this. if it does not perform I will move to a rasp 4)
-/
+This project currently uses a rasp 4 
+
 # Hardware
 - A raspberry Pi
-  * I used a 3B+ (but presumably a 4 would work, zero2w is ordered, lets see if that works)
+  * I used a 4
   * an micro sd card (with a clean raspian image, or a way to flash a new image to the micro-sd)
 - An external storage device
   * I used an 2.5inch samsung ssd, with a ssd to usb connector
